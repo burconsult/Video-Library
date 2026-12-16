@@ -1,11 +1,13 @@
 ---
 name: video-library
-description: Edit footage and dialogue, plan cuts, reframe clips, time captions, mix sound, build editable HyperFrames or Remotion graphics, and verify video exports. Use for a video editing task, a cut review or an editable motion project. Skip unrelated web animation, playback and image work.
+description: Edit footage and dialogue, plan or review cuts, reframe clips, time captions, mix sound, build editable HyperFrames or Remotion graphics, assemble rendered shots and verify video exports. Skip page layout and embedding an unchanged video.
 ---
 
 # Video Library
 
 Begin with the requested cut, audience, source rights and next edit. Preserve the chosen editor, approved words and delivery constraints. A critique can stay read-only. For an edit, return the actual requested media and keep the decisions editable.
+
+For mixed work, keep the master timeline here. Use 3D Library for a new or faulty scene and Design Library for unresolved visual hierarchy or page integration when available. If the source frames are right and the cut stutters, check edit boundaries and output timestamps before changing the scene.
 
 Select the few relevant [guides](catalog.md). For footage, [inspect local media](references/local.md) before setting times or proposing crops. For graphics, choose [HTML timelines](references/hyperframes.md) or [React compositions](references/remotion.md) from the existing project and handoff. Use [one timeline](references/timeline.md) for mixed work. Reuse project versions and match renderer packages. Keep the original media and edit in a fresh destination.
 

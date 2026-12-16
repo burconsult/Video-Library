@@ -23,6 +23,8 @@ Listen for the chord change at four seconds. It lands on the first frame of Nigh
 | Finish an existing sequence | [Timeline](skills/video-library/references/timeline.md) · [Editor handoff](skills/video-library/references/editors.md) | Frame budgets, audio offsets and exchange checks |
 | Verify a master | [Sound](skills/video-library/references/sound.md) · [Delivery](skills/video-library/references/delivery.md) | A decode check, technical measurements and a playback checklist |
 
+For a film with an original shot, agree on its [usable frames and transition handles](skills/video-library/references/timeline.md#bring-in-a-rendered-shot) with [3D Library](https://github.com/burconsult/3D-Library). Keep the dialogue, captions and final cut on the same timeline. If the approved movie only needs to fit a web page, start with [Design Library](https://github.com/burconsult/Design-Library). Each skill works independently.
+
 ## Install
 
 Use Python 3.10+ and Git on macOS or Linux. Clone the full repository so the installer can check the committed files and recognise earlier versions.
@@ -67,5 +69,3 @@ Expect 105 frames, a 3.50-second square MP4, a UTF-8 SRT and a report. Compare f
 ## Maintain the library
 
 Run `python3 -B -m unittest discover -s tests -v` with the media tools available. [Validation notes](docs/test-results.md) distinguish local render tests from the smaller automation suite. Review [trust boundaries](SECURITY.md) and [contribution guidance](CONTRIBUTING.md) before adding upstream material.
-
-For brand and layout work, pair the skill with [Design Library](https://github.com/burconsult/Design-Library). For camera, materials and lighting, pair it with [3D Library](https://github.com/burconsult/3D-Library). Both are optional.

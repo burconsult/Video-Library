@@ -17,4 +17,4 @@ Start with the deliverable. A tool choice for one shot need not determine how th
 | Continue an existing editor project | [Editor handoff](references/editors.md) | Preserve project structure, handles, undo and alternate sequences. |
 | Check a master and its variants | [Delivery](references/delivery.md) | Decode the saved export and inspect picture, audio and captions. |
 
-For a branded explainer, settle the visual hierarchy with Design Library when available. Use 3D Library for a shot that needs geometry or lighting. For a production request involving licensed stock, voice providers or budget tracking, use an available production workflow within the approved scope. None of these are required for a local cut.
+For production involving licensed stock, voice providers or budget tracking, use an available production workflow within the approved scope. A local cut can run independently.
