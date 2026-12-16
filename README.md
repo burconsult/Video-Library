@@ -2,7 +2,7 @@
 
 **One Codex skill for editing footage and making motion graphics.** Plan a cut, reframe it for a phone, change a title, mix a soundtrack and check the finished file. The [catalog](skills/video-library/catalog.md) routes each request to the relevant parts of 12 short guides.
 
-[Watch the 7.6-second demo with sound](examples/showcase.mp4) · [Try an edit](#try-an-edit) · [Install](#install) · [Source review](docs/sources.md) · [Test results](docs/test-results.md)
+[Watch the 7.6-second demo with sound](examples/showcase.mp4) · [Try an edit](#try-an-edit) · [Install](#install) · [Source review](docs/sources.md) · [Test results](docs/test-results.md) · [GitHub checks](https://github.com/burconsult/Video-Library/actions/workflows/check.yml)
 
 | [Signal · Remotion](examples/signal.mp4) | [Night Shift · HyperFrames](examples/night-shift.mp4) |
 | --- | --- |
@@ -25,14 +25,16 @@ Listen for the chord change at four seconds. It lands on the first frame of Nigh
 
 ## Install
 
-From a full Git checkout on macOS or Linux, use Python 3.10+ and Git.
+Use Python 3.10+ and Git on macOS or Linux. Clone the full repository so the installer can check the committed files and recognise earlier versions.
 
 ```sh
-python3 -B tools/check.py
+git clone https://github.com/burconsult/Video-Library.git &&
+cd Video-Library &&
+python3 -B tools/check.py &&
 python3 -B tools/install.py
 ```
 
-The installer copies the committed skill to `~/.codex/skills/video-library` or the skills folder in an absolute `CODEX_HOME`. It leaves the demo media, tests and source review in the repository. It recognises earlier committed copies and preserves unfamiliar installations and local edits. Repeat the commands after reviewing and committing an update. For removal, move the installed folder outside the skills directory.
+The installer copies the committed skill to `~/.codex/skills/video-library` or the skills folder in an absolute `CODEX_HOME`. It leaves the demo media, tests and source review in the repository. It preserves unfamiliar installations and local edits. To update, review the changes in your checkout and repeat the last two commands. For removal, move the installed folder outside the skills directory.
 
 Start a new Codex conversation in any project. Select **Video Library** or use `$video-library` directly.
 
