@@ -1,0 +1,9 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "clips": [
+    {"source": "signal.mp4", "start": 0, "frames": 120},
+    {"source": "night-shift.mp4", "start": 0, "frames": 108}
+  ]
+}

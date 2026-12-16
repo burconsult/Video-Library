@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+node_modules/
+.venv/
+.env
+.env.*
+.hyperframes/
+out/
+proof/
+*.wav
+*.mov
+*.mp4
+!examples/signal.mp4
+!examples/night-shift.mp4
+!examples/showcase.mp4

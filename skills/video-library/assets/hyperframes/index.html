@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[
+  {"id":"station","type":"string","label":"Station","default":"AFTER HOURS FM"},
+  {"id":"titleTop","type":"string","label":"Title, first line","default":"NIGHT"},
+  {"id":"titleBottom","type":"string","label":"Title, second line","default":"SHIFT"},
+  {"id":"schedule","type":"string","label":"Schedule","default":"FRIDAYS   23:00 – 01:00"},
+  {"id":"sun","type":"color","label":"Sun","default":"#ff6139"},
+  {"id":"sea","type":"color","label":"Water","default":"#9c8cff"}
+]'>
+<head>
+  <meta charset="utf-8">
+  <title>Night Shift · After Hours FM</title>
+  <link rel="icon" href="data:,">
+  <style>
+    @font-face {
+      font-family: "Shift Display";
+      src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold");
+      font-weight: 700;
+    }
+    * { box-sizing: border-box }
+    body { margin: 0; background: #101022 }
+    #root {
+      position: relative; width: 1920px; height: 1080px; overflow: hidden;
+      color: #fff5dc; font: 700 34px/1 "Shift Display", sans-serif;
+    }
+    #paper, #night-art, #night-copy { position: absolute; inset: 0 }
+    #paper { background: #101022 }
+    #night-copy { z-index: 2 }
+    #mast, #schedule { position: absolute; left: 204px; white-space: pre }
+    #mast { top: 176px; display: flex; align-items: center; gap: 28px; letter-spacing: 5px }
+    #signal { color: var(--sun, #ff6139) }
+    h1 { position: absolute; left: 190px; top: 292px; margin: 0; font-size: 220px; line-height: .92; letter-spacing: -9px }
+    .line, .word { display: block }
+    .line { overflow: hidden; padding: 7px 20px 7px 0 }
+    #schedule { top: 810px; font-size: 41px; letter-spacing: 1.1px; font-variant-numeric: tabular-nums }
+    #orbit { position: absolute; top: 0; left: 805px; width: 1080px; height: 1080px }
+    #rings { fill: none; stroke: var(--sea, #9c8cff); stroke-width: 2.8 }
+    #sunlight { fill: var(--sun, #ff6139) }
+    #reflection { fill: var(--sea, #9c8cff) }
+  </style>
+</head>
+<body>
+  <div id="root" data-composition-id="night" data-start="0" data-width="1920"
+       data-height="1080" data-duration="3.6" data-fps="30">
+    <div id="paper"></div>
+    <div class="clip" id="night-art" data-track-kind="graphics" data-track-index="0"
+         data-start="0" data-duration="3.6">
+      <svg id="orbit" viewBox="0 0 1080 1080" aria-hidden="true">
+        <defs>
+          <clipPath id="disc"><circle cx="540" cy="540" r="292"/></clipPath>
+          <clipPath id="sky"><rect x="240" y="230" width="600" height="334"/></clipPath>
+        </defs>
+        <g id="rings">
+          <circle cx="540" cy="540" r="318"/>
+          <circle cx="540" cy="540" r="333"/>
+          <circle cx="540" cy="540" r="348"/>
+          <circle cx="540" cy="540" r="363"/>
+          <circle cx="540" cy="540" r="378"/>
+          <circle cx="540" cy="540" r="393"/>
+          <circle cx="540" cy="540" r="408"/>
+          <circle cx="540" cy="540" r="423"/>
+          <circle cx="540" cy="540" r="438"/>
+          <circle cx="540" cy="540" r="453"/>
+        </g>
+        <g clip-path="url(#sky)">
+          <circle id="sunlight" cx="540" cy="540" r="292"/>
+        </g>
+        <g clip-path="url(#disc)">
+          <g id="reflection">
+            <rect x="240" y="578" width="600" height="32"/>
+            <rect x="240" y="622" width="600" height="27"/>
+            <rect x="240" y="662" width="600" height="22"/>
+            <rect x="240" y="698" width="600" height="18"/>
+            <rect x="240" y="732" width="600" height="15"/>
+            <rect x="240" y="764" width="600" height="13"/>
+            <rect x="240" y="796" width="600" height="11"/>
+            <rect x="240" y="824" width="600" height="9"/>
+          </g>
+        </g>
+        <g id="stars" fill="#fff5dc">
+          <g transform="translate(812 274)">
+            <path id="spark" stroke="#101022" stroke-width="8"
+                  d="M0 -118 Q9 -12 94 0 Q9 12 0 118 Q-9 12 -94 0 Q-9 -12 0 -118Z"/>
+          </g>
+          <circle cx="189" cy="734" r="14" stroke="#101022" stroke-width="5"/>
+          <circle cx="862" cy="748" r="8" stroke="#101022" stroke-width="4"/>
+        </g>
+      </svg>
+    </div>
+    <div class="clip" id="night-copy" data-track-kind="graphics" data-track-index="1"
+         data-start="0" data-duration="3.6">
+      <div id="mast">
+        <svg id="signal" viewBox="0 0 84 56" width="84" height="56" aria-hidden="true"
+             stroke="currentColor" stroke-width="9">
+          <path d="M5 20v16 M20 10v36 M35 0v56 M50 13v30 M65 6v44 M80 18v20"/>
+        </svg>
+        <span id="station" data-var-text="station">AFTER HOURS FM</span>
+      </div>
+      <h1>
+        <span class="line"><span class="word" id="first" data-var-text="titleTop">NIGHT</span></span>
+        <span class="line"><span class="word" id="second" data-var-text="titleBottom">SHIFT</span></span>
+      </h1>
+      <div id="schedule" data-var-text="schedule">FRIDAYS   23:00 – 01:00</div>
+    </div>
+    <!-- LOCAL_GSAP -->
+    <script>
+      // The source previews the final card. Preparation adds the local GSAP script.
+      if (window.gsap) {
+        const tl = gsap.timeline({paused: true});
+        tl.fromTo("#first, #second", {y: 225}, {
+          y: 0, duration: .67, stagger: .13, ease: "power3.out"
+        }, .08);
+        tl.fromTo("#sunlight", {y: 240}, {y: 0, duration: 1.28, ease: "power3.out"}, 0);
+        tl.fromTo("#reflection rect", {scaleX: 0, transformOrigin: "50% 50%"}, {
+          scaleX: 1, duration: .55, stagger: .066, ease: "power2.inOut"
+        }, .23);
+        tl.fromTo("#rings circle", {scale: .66, opacity: 0, svgOrigin: "540 540"}, {
+          scale: 1, opacity: 1, duration: .98, stagger: .069, ease: "power3.out"
+        }, .04);
+        tl.fromTo("#schedule", {opacity: 0, y: 33}, {
+          opacity: 1, y: 0, duration: .42, ease: "power2.out"
+        }, .67);
+        tl.fromTo("#stars", {opacity: 0}, {opacity: 1, duration: .36}, .94);
+        tl.fromTo("#spark", {scale: .2, transformOrigin: "50% 50%"}, {
+          scale: 1, duration: .68, ease: "power3.out"
+        }, .94);
+        tl.fromTo("#spark", {scale: 1}, {
+          scale: .74, yoyo: true, repeat: 1, duration: .51, ease: "sine.inOut", immediateRender: false
+        }, 1.72);
+        tl.set({}, {}, 3.6);
+        window.__timelines = window.__timelines || {};
+        window.__timelines["night"] = tl;
+      }
+    </script>
+  </div>
+</body>
+</html>

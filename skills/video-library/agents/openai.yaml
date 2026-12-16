@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Library"
+  short_description: "Cut footage, build motion graphics and verify exports"
+  default_prompt: "Use $video-library to inspect the footage, plan the cuts, render a new edit and check it against the brief."

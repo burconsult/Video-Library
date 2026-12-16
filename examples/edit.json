@@ -1,0 +1,30 @@
+{
+  "width": 720,
+  "height": 720,
+  "fps": 30,
+  "clips": [
+    {
+      "source": "signal.mp4",
+      "start": 0,
+      "frames": 60
+    },
+    {
+      "source": "signal.mp4",
+      "start": 2.5,
+      "frames": 45
+    }
+  ],
+  "caption_mode": "soft",
+  "captions": [
+    {
+      "from": 6,
+      "to": 50,
+      "text": "The pulse travels right."
+    },
+    {
+      "from": 60,
+      "to": 102,
+      "text": "Watch the taller bars."
+    }
+  ]
+}
