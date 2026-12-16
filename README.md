@@ -1,6 +1,6 @@
 # Video Library
 
-**One Codex skill for editing footage and making motion graphics.** Plan a cut, reframe it for a phone, change a title, mix a soundtrack and check the finished file. The [catalog](skills/video-library/catalog.md) routes each request to the relevant parts of 12 short guides.
+**One Codex skill for editing footage and making motion graphics.** Plan a cut, reframe it for a phone, change a title, mix a soundtrack and check the finished file. The [catalog](skills/video-library/catalog.md) routes each request to the relevant parts of 13 short guides.
 
 [Watch the 7.6-second demo with sound](examples/showcase.mp4) · [Try an edit](#try-an-edit) · [Install](#install) · [Source review](docs/sources.md) · [Test results](docs/test-results.md) · [GitHub checks](https://github.com/burconsult/Video-Library/actions/workflows/check.yml)
 
@@ -10,6 +10,12 @@
 | [React source](skills/video-library/assets/remotion/index.tsx) · 120 frames | [HTML source](skills/video-library/assets/hyperframes/index.html) · 108 frames |
 
 Listen for the chord change at four seconds. It lands on the first frame of Night Shift. Both shots, the [cut list](examples/showcase.json) and the [score](examples/score.py) can be edited separately. [Rebuild the demo](examples/README.md) from the two included shots with Python and FFmpeg.
+
+## How far can the edit go?
+
+“Give the last cut a little kick” might change one sound cue. “Go totally nuts with the storytelling” invites a new structure. The [art direction guide](skills/video-library/references/art-direction.md) uses the freedom in your brief and asks a question only when the answer would change the treatment.
+
+Try **Night Garden**. The Design Library poster offers three entry times, 20:00, 21:00 and 22:00. The bud stays closed while its shadow blooms. For a six-second film, give each hour two seconds. Then try one second, one second and four. Does the longer last hold give viewers time to spot the trick and read the date? Watch muted at phone size and check the title against the widest spread of petals.
 
 ## Pick a starting point
 

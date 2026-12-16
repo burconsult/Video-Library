@@ -5,6 +5,7 @@ Start with the deliverable. A tool choice for one shot need not determine how th
 | Task | Open first | Decision |
 | --- | --- | --- |
 | Inspect footage, trim, assemble or reframe | [Local editing](references/local.md) | Probe, analyse, validate a plan, render into a new folder and verify. |
+| Find a distinctive treatment or improve a composition | [Art direction](references/art-direction.md) | Connect the premise to framing, colour, rhythm and sound. |
 | Decide what belongs in the cut | [Editing judgement](references/editorial.md) | Preserve intent, motivate a transition and compare two rhythms. |
 | Use a reference short or a rough transcript | [Reference analysis](references/reference.md) | Separate shots, evidence, rights and transferable pacing. |
 | Remove pauses or caption dialogue | [Dialogue](references/dialogue.md) | Protect qualifications and retime cues to the finished edit. |

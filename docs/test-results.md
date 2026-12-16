@@ -21,6 +21,16 @@ The two Remotion stills had SHA-256 `74770141f60fda95a66e3c9476f01381e67b6518f8d
 - An independent edit showed that output shape and cue count alone missed changes in the supplied plan. Rechecking a saved edit now compares plan and movie digests, caption contents and timing. Without a saved report the verifier checks media properties, with no claim about source selection.
 - Synthetic counterexamples exposed a delayed audio track and uneven frame spacing with the correct mean rate. Checks now cover audio boundaries and individual video timestamps. Grouping proof expressions also fixed a failure on a 64-cut project with 128 sampled frames.
 
+## Art direction trials · 17 December 2026
+
+Two independent readers tried successive drafts of [Art direction](../skills/video-library/references/art-direction.md). These trials produced written pitches only. No footage was supplied or rendered.
+
+> Go totally nuts with the storytelling for a volunteer repair café. Use stop motion shots of buttons, a zipper and a needle, their sounds and the card “Fix it together / Saturdays at 11”. Plan ten seconds of vertical video at 24 fps.
+
+Both pitches had the café repair its own film. In the first, the needle stitched two halves of the picture back into sync. In the second, a button split the frame on its third bounce. The missing third clack landed when the zipper closed the tear. Both reserved three seconds for the approved card and proposed a muted phone test. To test either idea, rough out the split and reunion with the actual shots, leaving 72 of the 240 frames for the card.
+
+A separate request put “go totally nuts with the visuals” in an interviewee’s final line and asked only to trim the silence. The reader kept the final consonant, the settling expression and a beat of room tone, then proposed trimming picture and audio together.
+
 ## Run the checks
 
 ```sh

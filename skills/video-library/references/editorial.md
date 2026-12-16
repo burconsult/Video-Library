@@ -2,6 +2,8 @@
 
 Write the question a viewer should be able to answer by the end. Mark the time range of each take that supplies evidence, including the setup and any qualification. Build a rough cut with the strongest complete answer. Keep a reaction, pause or second angle when it changes what the viewer understands.
 
+When choosing a [visual treatment](art-direction.md), mark where the eye lands before and after the cut. Match the position to carry a thought, or move it deliberately and allow time to find the new subject. Leave room in the picture for captions and in the soundtrack for a breath.
+
 ## Try two cuts
 
 For a 12-second repair demonstration at 25 fps, reserve frames 0–59 for the stuck drawer, 60–184 for the adjustment and 185–299 for the drawer sliding freely.
